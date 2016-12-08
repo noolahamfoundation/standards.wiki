@@ -12,6 +12,10 @@ The purpose of this document is to provide standards and guidelines for text and
 == Audience ==
 This document is intended for Management, Staff, Technology Team and RB.
 
+== Executive Summary ==
+* Text materials must be scanned using min 400 dpi, 24 bit color, TIFF uncompressed.
+* Images should scanned using min 600 dpi, 24 bit color, TIFF uncompressed.
+
 == Background ==
 NF’s digitalization activities began as an amature effort to accelerate digital preservation.  As the project evolved, NF began a process of re-evaluating the equipments, standards, technologies and workflows used in digitalization.  The aim of the re-evaluation is to align NF in accordance with international standards, and improve overall quality and efficiency.  This “T10: Digitalization Standards” document outlines the standards and the quality assurance workflow to be used for scanning.
 
