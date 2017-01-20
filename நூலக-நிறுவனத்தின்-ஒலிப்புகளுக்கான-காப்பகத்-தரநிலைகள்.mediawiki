@@ -1,4 +1,4 @@
-::::::::::::::{| class="wikitable"
+{| class="wikitable"
 |-
 !NF Audio 
 !Archiving Standards 
