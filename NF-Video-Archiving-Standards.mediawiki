@@ -46,32 +46,56 @@ As in any other media authenticity, quality, storage, record integrity, metadata
 ! Standard
 ! Reasoning
 |-
+|Codec
 |
+|JPEG2000 lossless or Uncompressed YCbCr
+|http://www.carli.illinois.edu/sites/files/digital_collections/documentation/guidelines_for_video.pdf
+|-
+|Container Format
+|
+|MXF 
+|http://www.carli.illinois.edu/sites/files/digital_collections/documentation/guidelines_for_video.pdf
+|-
+|Image/Frame Resolution
+|
+|SD = 640 x 480 resolution<br/> (assuming 4:3 original aspect ratio)<br/>HD = 1280 x 720 or 1920 x 1080
+|http://www.carli.illinois.edu/sites/files/digital_collections/documentation/guidelines_for_video.pdf
+|-
+|Bit Depth
+|Indicates the quality of each pixel in a frame.
+|30 bits ?? 
+|http://www.carli.illinois.edu/sites/files/digital_collections/documentation/guidelines_for_video.pdf
+|-
+|Data Rate
 |
 |
 |
 |-
-|
-|
-|
+|Scanning Type
+|“Scanning in this context refers to the means in which the frame image is captured.”
+|Progressive
+|http://www.carli.illinois.edu/sites/files/digital_collections/documentation/guidelines_for_video.pdf
+|-
+|Audio Stream
+|Audio stream for 
+|48? Khz/24-bit PCM
 |
 |-
-|
-|
-|
-|
-|-
-|
-|
-|
+|* Frame Rate 
+|“Frame rate” refers to the number of frames displayed per second during playback.
+|30 frames for non films and 24 for films
 |
 |-
-|
-|
-|
+|* Data Rate (Bit Rate)
+|"This value is a measurement of the amount of information delivered over a given period of time."
+|30 MiB/s
 |
 |-
-
+|* Delivery Format
+|
+|Theora or WebM
+|
+|-
 |}
 
 == Embedded Technical Metadata ==
