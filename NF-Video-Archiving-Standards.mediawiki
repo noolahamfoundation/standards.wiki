@@ -135,7 +135,7 @@ Video transcoding is converting from one codec to another code.  Master video fi
 === Appendix - Notes ===
 Digitization from Video Tape to Digital Files
 
-=== References ===
+== References ==
 http://library.nyu.edu/preservation/VARRFP.pdf
 
 http://www.carli.illinois.edu/sites/files/digital_collections/documentation/guidelines_for_video.pdf
