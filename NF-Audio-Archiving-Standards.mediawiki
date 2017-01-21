@@ -1,4 +1,5 @@
-= T25: NF Audio Archiving Standards <br/> (நூலக நிறுவனத்தின் ஒலிப்புகளுக்கான காப்பகத் தரநிலைகள்) =
+= T25: NF Audio Archiving Standards =
+<h3> நூலக நிறுவனத்தின் ஒலிப்புகளுக்கான காப்பகத் தரநிலைகள் </h3>
 {| class="wikitable"
 |-
 !NF Audio 
