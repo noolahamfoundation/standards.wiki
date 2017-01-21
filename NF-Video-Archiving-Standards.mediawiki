@@ -1,0 +1,60 @@
+= T26: NF Video Archiving Standards =
+<h3>நூலக நிறுவனத்தின் காப்பகத் தரநிலைகள் </h3>
+== Table-1 ==
+== Purpose of the Document ==
+The purpose of this document is to provide standards and guidelines for digitization, preservation and archiving of video records managed by Noolaham Foundation.  
+
+== Audience ==
+This document is intended for Management, Staff, Technology Team and RB.
+
+== Technical Challenges In Preserving Audio Records ==
+As in any other media authenticity, quality, storage, record integrity, metadata, and software and hardware obsolescence are major technical challenges in creating, preserving and using video records.  However, unlike other media, video is a very difficult and costly media to create, store, preserve and use.  For example, “Uncompressed 1080i high-definition video recorded at 60 frames per second eats up 410 gigabytes per hour of video.”  The technical challenges involved in transcoding and delivering video to end users is significant.  
+
+== Quality Measurers ==
+Table-2
+
+== Embedded Technical Metadata ==
+Embedded Technical Metadata can be generated using open source software such as MediaInfo.  
+
+<h4>Sample embedded technical metadata fields </h4>
+<poem>
+Complete File Name
+Video Format
+Video Codec ID
+Video Bit Rate
+Video Width
+Video Height
+Video Standard
+Video Color Space
+Video Frame Rate
+Audio Format
+Audio Codec ID
+Audio Bit Rate
+Audio Bit Depth
+Audio Sampling
+Audio Resolution
+Format Extension
+MIME Type
+Format Version
+File Size
+Duration
+File Modified Date
+Encoded_Date
+Tagged_Date
+Encryption
+</poem>
+
+== Appendix - Transcoding ==
+Video transcoding is converting from one codec to another code.  Master video files will needs to be transcoded into a code for distribution.  
+
+=== Appendix - Notes ===
+Digitization from Video Tape to Digital Files
+
+=== References ===
+http://library.nyu.edu/preservation/VARRFP.pdf
+
+http://www.carli.illinois.edu/sites/files/digital_collections/documentation/guidelines_for_video.pdf
+
+http://www.niso.org/apps/group_public/download.php/4237/IP_McLellan_Selecting_Formats_isqv22no2.pdf
+
+http://blogs.loc.gov/digitalpreservation/2011/07/whither-digital-video-preservation/
