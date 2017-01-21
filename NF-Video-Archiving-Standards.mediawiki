@@ -1,6 +1,33 @@
 = T26: NF Video Archiving Standards =
 <h3>நூலக நிறுவனத்தின் காப்பகத் தரநிலைகள் </h3>
-== Table-1 ==
+{| class="wikitable"
+|-
+!NF Video 
+!Archiving Standards 
+|-
+|Title
+|NF Video Archiving Standards
+|-
+|Document Type
+|Standards
+|-
+|Security Classification
+|Technology, RB
+|-
+|Department
+|NF Technology
+|-
+|Author (s)
+|
+|-
+|Approval
+|
+|-
+|Version
+|Draft 1 - April 17, 2015
+|-
+|}
+
 == Purpose of the Document ==
 The purpose of this document is to provide standards and guidelines for digitization, preservation and archiving of video records managed by Noolaham Foundation.  
 
@@ -11,7 +38,41 @@ This document is intended for Management, Staff, Technology Team and RB.
 As in any other media authenticity, quality, storage, record integrity, metadata, and software and hardware obsolescence are major technical challenges in creating, preserving and using video records.  However, unlike other media, video is a very difficult and costly media to create, store, preserve and use.  For example, “Uncompressed 1080i high-definition video recorded at 60 frames per second eats up 410 gigabytes per hour of video.”  The technical challenges involved in transcoding and delivering video to end users is significant.  
 
 == Quality Measurers ==
-Table-2
+
+{| class="wikitable"
+|-
+! Quality Measure
+! Description
+! Standard
+! Reasoning
+|-
+|
+|
+|
+|
+|-
+|
+|
+|
+|
+|-
+|
+|
+|
+|
+|-
+|
+|
+|
+|
+|-
+|
+|
+|
+|
+|-
+
+|}
 
 == Embedded Technical Metadata ==
 Embedded Technical Metadata can be generated using open source software such as MediaInfo.  
