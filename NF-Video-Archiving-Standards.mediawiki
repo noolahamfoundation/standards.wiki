@@ -1,12 +1,11 @@
-= T26: NF Video Archiving Standards =
-<h3>நூலக நிறுவனத்தின் காப்பகத் தரநிலைகள் </h3>
+
 {| class="wikitable"
 |-
 !NF Video 
 !Archiving Standards 
 |-
 |Title
-|NF Video Archiving Standards
+|NF Video Archiving Standards - நூலக நிறுவனத்தின் காப்பகத் தரநிலைகள்
 |-
 |Document Type
 |Standards
