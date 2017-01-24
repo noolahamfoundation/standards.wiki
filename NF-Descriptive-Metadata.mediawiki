@@ -24,7 +24,7 @@
 
 Descriptive metadata describes a resource for purposes such as discovery and identification. It can include elements such as title, abstract, author, and keywords. In our case this information is available in the wiki. It is based on Dublin Core.
 
-The [https://docs.google.com/spreadsheets/d/1s3M-sfk49z9E5bCTsf77bthLCf40XByX4Fymu-xzoRM/edit#gid=0 Dublin Core Application profile] describes NF’s implementation of Dublin Core.  Currently, this is mostly for guidance, more than a strict standard for implementation.  This will aid our metadata research and implementation further. 
+The [https://docs.google.com/spreadsheets/d/1s3M-sfk49z9E5bCTsf77bthLCf40XByX4Fymu-xzoRM/edit?usp=sharing Dublin Core Application profile] describes NF’s implementation of Dublin Core.  Currently, this is mostly for guidance, more than a strict standard for implementation.  This will aid our metadata research and implementation further. 
 
 With Dublin Core, it is easy to grasp the core metadata elements.  However, it has been long recognized that the basic is not enough, thus they have extended the core with qualifiers (additional metadata terms, vocabulary schemes and syntax schemes).
 
