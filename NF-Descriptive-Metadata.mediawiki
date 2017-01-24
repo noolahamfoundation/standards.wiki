@@ -1,0 +1,26 @@
+== NF aims to implement the following metadata standards ==
+{| class="wikitable"
+|-
+|Metadata Type
+|Standard
+|Example
+|-
+|Descriptive Metadata
+|Extended Dublin Core
+|Title, author, publisher, date|
+|-
+|Preservation/Administration/Rights Metadata
+|PREMIS
+|
+|-
+|Technical Metadata
+|PREMIS (Digitization metadata) <br/> Standards specific to content types
+|
+|-
+|Structural Metadata
+|EPUB (for tiff!)<br/>METS (for packaging)
+|
+|}
+
+
+
