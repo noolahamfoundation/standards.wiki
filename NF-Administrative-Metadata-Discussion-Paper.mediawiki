@@ -126,11 +126,8 @@ Information needed to be collected for each metadata element:
 * metadata name/element: பெயர்/தலைப்பு - Title
 * metadata description: A name given to the resource.  http://dublincore.org/documents/dces/ 
 * metadata type (string, integer, Boolean): Text (as per schema ): http://dublincore.org/schemas/xmls/qdc/dc.xsd 
-* metadata namespace (if applicable): 
-
-http://purl.org/dc/elements/1.1/  
-
-http://dublincore.org/schemas/xmls/ )
+* metadata namespace (if applicable): http://purl.org/dc/elements/1.1/  
+::: http://dublincore.org/schemas/xmls/ )
 * metadata standard (if applicable): Dublin Core
 
 == மூல ஆவணம் ==
