@@ -1,0 +1,130 @@
+{|
+|-
+|Title
+|NF’s Administrative Metadata Discussion Paper
+|-
+|Document Type
+|Discussion Paper
+|-
+|Security Classification
+|Technology, RB
+|-
+|Department
+|NF Technology
+|-
+|Author (s)
+|Natkeeran L. Kanthan
+|-
+|Version
+|Initial Draft 1.0 - Jan 12, 2015
+|-
+|}
+
+== Purpose of the Document ==
+The purpose of the document is to provide technical background information at high level to help determine an administrative metadata standard that can be adopted by the Noolaham Foundation.
+
+== Audience ==
+This document is intended for Technology Team and RB.
+
+== Related Documents ==
+[https://docs.google.com/document/d/1eYB5bowzT726bqtcSS15WL-QQrxiCfIJo-nWgxD-G6s/edit NF Descriptive Metadata Fields]
+
+[https://docs.google.com/document/d/19SCOm_oOkEi0NpI07ZBQMQa2VIigF5rlLq5RoHw67nQ/edit NF Administrative Metadata Fields]
+
+== Introduction ==
+Metadata is the  “characterization or description documenting the identification, management, nature, use, or location of information resources (data)”.  Metadata is organized into the following four major categories: descriptive metadata, structural metadata, user metadata and administrative metadata.  Descriptive and structural metadata describe the content and content organization of a resource.  “Use Metadata manages user access, user tracking and multi-versioning information.”  Administrative metadata is the data needed to create, preserve, manage and use an information resource.
+
+Administrative metadata provides information to help manage a resource, such as when and how it was created, who can access it, copyrights information, selection criteria or archiving policy, contractual information and general administrative information.  Administrative metadata is further categorized into technical metadata, preservation metadata and rights management metadata. 
+
+== Overview of Standards ==
+The concept of administrative metadata and related standards is relatively a new development in archiving.  Thus unlike in descriptive metadata where there exist an array of standards (MODs, Dublin Core, MARC), the administrative metadata standards are still evolving.  Thus, administrative metadata “tend to be less standardized and more aligned with local requirements.”  There is also an overlap between administrative and preservation metadata and metadata standards.  In general, administrative metadata encomposes preservation metadata, and different standards emphasize different activities.  
+
+Metadata Encoding and Transmission Standard (METS) along with PREservation Metadata: Implementation Strategies (PREMIS) guidelines have emerged as the more established mechanism to implement administrative metadata.  Before reviewing METS and PREMIS we will review other alternatives.  
+
+Dublin Core Administrative Components is a proposal developed by DCMI Administrative Metadata Working Group.  As with Dublin Core, AC is designed to be simple. However, its scope is limited and has not been widely adopted.  
+
+The Open Archives Initiative Protocol for Metadata Harvesting (OAI-PMH) includes elements for administrative metadata.  Open Archival Information System has a metadata framework to support preservation of digital objects as well.  On the balance, METS and PREMIS solution offers better integrated approach, flexibility, extensibility and wider community support. 
+
+== METS  and PREMIS ==
+The Metadata Encoding and Transmission Standard (METS) is a mature, widely adopted and supported standard to encode descriptive, administrative and structural metadata about digital objects.  It is  expressed using XML.  It is designed in conformance with OAIS.  One of the main features of the METS standards is that other metadata standards can be used within its sections.  
+
+There are seven possible sections of a METS document:
+*METS Header (metsHdr)
+*Descriptive Metadata Section (dmdSec)
+*Administrative Metadata Section (amdSec)
+*File Group Section (fileSec)
+*Structural Map (structMap)
+*Structural Map Linking Section (structLink)
+*Behavior Section (behaviorSec)
+
+Only Structural Map is mandatory.  It describes the hierarchical order of the digital elements within the digital object.  The Administrative Metadata section contains four principles subelements.  The are:
+*Technical Metadata (techMD)
+*Rights Metadata (rightsMD)
+*Sources Metadata (sourceMD)
+*Preservation Metadata / Digital Provenance Metadata (digiprovMD)
+
+Digital Provenance Metadata “records information about master/derivative relationships between the current digital object and its earlier forms, as well as recording information about format transformations and other preservation actions undertaken by the repository in relation to the object.”  PREMIS Data Dictionary has been used to describe the preservation metadata.  
+
+The PREMIS Data Dictionary defines a core set of semantic units that repositories should know in order to perform their preservation functions.  The Guidelines for Using PREMIS with METS for Exchange document outlines ways to use PREMIS with METs. 
+
+== Noolaham Foundation Administrative Metadata == 
+Noolaham Foundation has implemented a custom web application to record administrative metadata.  That application sections can be mapped to the administrative metadata subelements as below:
+
+Tracking Info - Sources Metadata / Preservation Metadata
+
+Scanning Quality Info - Technical Metadata
+
+Scanning Process Info - Preservation Metadata
+
+Distribution Info - Preservation Metadata
+
+Copyrights Info - Rights Metadata
+
+Additional Info - Preservation Metadata / Technical Metadata
+
+*Need more info regarding hardware and software being used
+*Need version control
+*Need integrity check
+
+== References ==
+https://rucore.libraries.rutgers.edu/collab/ref/spc_sawg_r7_0_file_hierarchy.pdf
+
+http://hopewiki.socialhistoryportal.org/index.php/Collecting_Administrative_Metadata
+
+http://www.cdlib.org/services/access_publishing/dsc/contribute/docs/GDO.pdf  *****
+
+http://www.dlib.org/dlib/july08/guenther/07guenther.html
+
+manage '''metadata'''.com/msa_r2/MSA_pt.3_r2a_dih.pp
+
+http://www.dlib.org/dlib/july08/guenther/07guenther.html
+
+https://www.library.cornell.edu/preservation/tutorial/metadata/table5-1.html
+
+http://www.loc.gov/standards/premis/guidelines-premismets.pdf *
+
+http://www.rinascimento-digitale.it/eventi/premis/premis-tutorial/Premis-pt1.pdf
+
+http://www.loc.gov/standards/premis/premis-mets.html
+
+http://www.library.illinois.edu/dcc/bestpractices/chapter_12_administrativemetadata.html
+
+http://www.paradigm.ac.uk/workbook/metadata/mets-amdsec.html
+
+http://www.dcc.ac.uk/resources/briefing-papers/standards-watch-papers/what-are-metadata-standards#sthash.Sop4JCkI.dpuf
+
+== Appendix ==
+Information needed to be collected for each metadata element:
+* metadata name/element
+* metadata description
+* metadata type (string, integer, Boolean)
+* metadata namespace (if applicable)
+* metadata standard (if applicable)
+
+=== Example: ===
+* metadata type: Descriptive Metadata
+* metadata name/element: பெயர்/தலைப்பு - Title
+* metadata description: A name given to the resource. ( http://dublincore.org/documents/dces/ )
+* metadata type (string, integer, Boolean): Text (as per schema: http://dublincore.org/schemas/xmls/qdc/dc.xsd )
+* metadata namespace (if applicable): http://purl.org/dc/elements/1.1/ ( http://dublincore.org/schemas/xmls/ )
+* metadata standard (if applicable): Dublin Core
