@@ -6,7 +6,7 @@
 |Example
 |-
 |Descriptive Metadata
-|Extended Dublin Core
+|Extended Dublin Core, MODS
 |Title, author, publisher, date|
 |-
 |Preservation/Administration/Rights Metadata
